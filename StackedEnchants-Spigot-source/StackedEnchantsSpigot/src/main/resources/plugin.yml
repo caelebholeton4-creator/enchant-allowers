@@ -1,0 +1,5 @@
+name: StackedEnchants
+version: 1.0.0
+main: dev.stackedenchants.StackedEnchants
+api-version: "1.21"
+description: Lets all protection enchants and all sword damage enchants combine on one item via the anvil.
