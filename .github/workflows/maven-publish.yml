@@ -9,9 +9,9 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-          cache: maven
       - run: mvn -B package
+        working-directory: StackedEnchants-Spigot-source/StackedEnchantsSpigot
       - uses: actions/upload-artifact@v4
         with:
           name: StackedEnchants
-          path: target/*.jar
+          path: StackedEnchants-Spigot-source/StackedEnchantsSpigot/target/*.jar
